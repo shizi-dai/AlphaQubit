@@ -1,0 +1,56 @@
+error(0.01) D0 D6
+error(0.01) D1 D11
+error(0.01) D2 D16
+error(0.01) D3 D7
+error(0.01) D4 D12
+error(0.01) D5 D17
+error(0.01) D6 D18
+error(0.01) D7 D21
+error(0.0198) D8
+error(0.0198) D9
+error(0.0198) D10
+error(0.01) D11 D19
+error(0.01) D12 D22
+error(0.0198) D13
+error(0.0198) D14
+error(0.0198) D15
+error(0.01) D16 D20
+error(0.01) D17 D23
+error(0.01) D18 D19
+error(0.01) D18 D21
+error(0.01) D18 L0
+error(0.01) D19 D20
+error(0.01) D19 D22
+error(0.01) D19 L0
+error(0.01) D20 D23
+error(0.01) D20 L0
+error(0.01) D21
+error(0.01) D21 D22
+error(0.01) D22
+error(0.01) D22 D23
+error(0.01) D23
+detector(1, 0, 0) D0
+detector(1, 2, 0) D1
+detector(1, 4, 0) D2
+detector(3, 0, 0) D3
+detector(3, 2, 0) D4
+detector(3, 4, 0) D5
+shift_detectors(0, 0, 1) 0
+detector(1, 0, 0) D6
+detector(3, 0, 0) D7
+detector(0, 1, 0) D8
+detector(2, 1, 0) D9
+detector(4, 1, 0) D10
+detector(1, 2, 0) D11
+detector(3, 2, 0) D12
+detector(0, 3, 0) D13
+detector(2, 3, 0) D14
+detector(4, 3, 0) D15
+detector(1, 4, 0) D16
+detector(3, 4, 0) D17
+detector(1, 0, 1) D18
+detector(1, 2, 1) D19
+detector(1, 4, 1) D20
+detector(3, 0, 1) D21
+detector(3, 2, 1) D22
+detector(3, 4, 1) D23

@@ -1,0 +1,1455 @@
+<svg viewBox="0 0 2704 2704"  version="1.1" xmlns="http://www.w3.org/2000/svg">
+<g id="qubit_dots">
+<circle id="qubit_dot:0:3_2:0" cx="80" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:0" cx="80" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:0" cx="144" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:0" cx="144" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:0" cx="144" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:0" cx="144" cy="336" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:0" cx="208" cy="80" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:0" cx="208" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:0" cx="208" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:0" cx="208" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:0" cx="208" cy="336" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:0" cx="272" cy="80" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:0" cx="272" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:0" cx="272" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:0" cx="272" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:0" cx="336" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:0" cx="336" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:0" cx="80" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:0" cx="80" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:0" cx="144" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:0" cx="144" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:0" cx="144" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:0" cx="144" cy="793.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:0" cx="208" cy="537.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:0" cx="208" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:0" cx="208" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:0" cx="208" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:0" cx="208" cy="793.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:0" cx="272" cy="537.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:0" cx="272" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:0" cx="272" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:0" cx="272" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:0" cx="336" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:0" cx="336" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:0" cx="80" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:0" cx="80" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:0" cx="144" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:0" cx="144" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:0" cx="144" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:0" cx="144" cy="1251.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:0" cx="208" cy="995.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:0" cx="208" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:0" cx="208" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:0" cx="208" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:0" cx="208" cy="1251.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:0" cx="272" cy="995.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:0" cx="272" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:0" cx="272" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:0" cx="272" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:0" cx="336" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:0" cx="336" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:0" cx="80" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:0" cx="80" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:0" cx="144" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:0" cx="144" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:0" cx="144" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:0" cx="144" cy="1708.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:0" cx="208" cy="1452.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:0" cx="208" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:0" cx="208" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:0" cx="208" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:0" cx="208" cy="1708.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:0" cx="272" cy="1452.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:0" cx="272" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:0" cx="272" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:0" cx="272" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:0" cx="336" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:0" cx="336" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:0" cx="80" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:0" cx="80" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:0" cx="144" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:0" cx="144" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:0" cx="144" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:0" cx="144" cy="2166.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:0" cx="208" cy="1910.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:0" cx="208" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:0" cx="208" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:0" cx="208" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:0" cx="208" cy="2166.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:0" cx="272" cy="1910.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:0" cx="272" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:0" cx="272" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:0" cx="272" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:0" cx="336" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:0" cx="336" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:0" cx="80" cy="2432" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:0" cx="80" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:0" cx="144" cy="2432" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:0" cx="144" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:0" cx="144" cy="2560" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:0" cx="144" cy="2624" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:0" cx="208" cy="2368" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:0" cx="208" cy="2432" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:0" cx="208" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:0" cx="208" cy="2560" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:0" cx="208" cy="2624" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:0" cx="272" cy="2368" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:0" cx="272" cy="2432" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:0" cx="272" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:0" cx="272" cy="2560" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:0" cx="336" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:0" cx="336" cy="2560" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:1" cx="537.6" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:1" cx="537.6" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:1" cx="601.6" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:1" cx="601.6" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:1" cx="601.6" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:1" cx="601.6" cy="336" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:1" cx="665.6" cy="80" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:1" cx="665.6" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:1" cx="665.6" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:1" cx="665.6" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:1" cx="665.6" cy="336" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:1" cx="729.6" cy="80" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:1" cx="729.6" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:1" cx="729.6" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:1" cx="729.6" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:1" cx="793.6" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:1" cx="793.6" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:1" cx="537.6" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:1" cx="537.6" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:1" cx="601.6" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:1" cx="601.6" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:1" cx="601.6" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:1" cx="601.6" cy="793.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:1" cx="665.6" cy="537.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:1" cx="665.6" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:1" cx="665.6" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:1" cx="665.6" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:1" cx="665.6" cy="793.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:1" cx="729.6" cy="537.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:1" cx="729.6" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:1" cx="729.6" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:1" cx="729.6" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:1" cx="793.6" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:1" cx="793.6" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:1" cx="537.6" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:1" cx="537.6" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:1" cx="601.6" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:1" cx="601.6" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:1" cx="601.6" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:1" cx="601.6" cy="1251.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:1" cx="665.6" cy="995.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:1" cx="665.6" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:1" cx="665.6" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:1" cx="665.6" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:1" cx="665.6" cy="1251.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:1" cx="729.6" cy="995.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:1" cx="729.6" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:1" cx="729.6" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:1" cx="729.6" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:1" cx="793.6" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:1" cx="793.6" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:1" cx="537.6" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:1" cx="537.6" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:1" cx="601.6" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:1" cx="601.6" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:1" cx="601.6" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:1" cx="601.6" cy="1708.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:1" cx="665.6" cy="1452.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:1" cx="665.6" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:1" cx="665.6" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:1" cx="665.6" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:1" cx="665.6" cy="1708.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:1" cx="729.6" cy="1452.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:1" cx="729.6" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:1" cx="729.6" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:1" cx="729.6" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:1" cx="793.6" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:1" cx="793.6" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:1" cx="537.6" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:1" cx="537.6" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:1" cx="601.6" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:1" cx="601.6" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:1" cx="601.6" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:1" cx="601.6" cy="2166.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:1" cx="665.6" cy="1910.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:1" cx="665.6" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:1" cx="665.6" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:1" cx="665.6" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:1" cx="665.6" cy="2166.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:1" cx="729.6" cy="1910.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:1" cx="729.6" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:1" cx="729.6" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:1" cx="729.6" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:1" cx="793.6" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:1" cx="793.6" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:1" cx="537.6" cy="2432" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:1" cx="537.6" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:1" cx="601.6" cy="2432" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:1" cx="601.6" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:1" cx="601.6" cy="2560" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:1" cx="601.6" cy="2624" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:1" cx="665.6" cy="2368" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:1" cx="665.6" cy="2432" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:1" cx="665.6" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:1" cx="665.6" cy="2560" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:1" cx="665.6" cy="2624" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:1" cx="729.6" cy="2368" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:1" cx="729.6" cy="2432" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:1" cx="729.6" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:1" cx="729.6" cy="2560" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:1" cx="793.6" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:1" cx="793.6" cy="2560" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:2" cx="995.2" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:2" cx="995.2" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:2" cx="1059.2" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:2" cx="1059.2" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:2" cx="1059.2" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:2" cx="1059.2" cy="336" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:2" cx="1123.2" cy="80" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:2" cx="1123.2" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:2" cx="1123.2" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:2" cx="1123.2" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:2" cx="1123.2" cy="336" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:2" cx="1187.2" cy="80" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:2" cx="1187.2" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:2" cx="1187.2" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:2" cx="1187.2" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:2" cx="1251.2" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:2" cx="1251.2" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:2" cx="995.2" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:2" cx="995.2" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:2" cx="1059.2" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:2" cx="1059.2" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:2" cx="1059.2" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:2" cx="1059.2" cy="793.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:2" cx="1123.2" cy="537.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:2" cx="1123.2" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:2" cx="1123.2" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:2" cx="1123.2" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:2" cx="1123.2" cy="793.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:2" cx="1187.2" cy="537.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:2" cx="1187.2" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:2" cx="1187.2" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:2" cx="1187.2" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:2" cx="1251.2" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:2" cx="1251.2" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:2" cx="995.2" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:2" cx="995.2" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:2" cx="1059.2" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:2" cx="1059.2" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:2" cx="1059.2" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:2" cx="1059.2" cy="1251.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:2" cx="1123.2" cy="995.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:2" cx="1123.2" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:2" cx="1123.2" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:2" cx="1123.2" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:2" cx="1123.2" cy="1251.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:2" cx="1187.2" cy="995.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:2" cx="1187.2" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:2" cx="1187.2" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:2" cx="1187.2" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:2" cx="1251.2" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:2" cx="1251.2" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:2" cx="995.2" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:2" cx="995.2" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:2" cx="1059.2" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:2" cx="1059.2" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:2" cx="1059.2" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:2" cx="1059.2" cy="1708.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:2" cx="1123.2" cy="1452.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:2" cx="1123.2" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:2" cx="1123.2" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:2" cx="1123.2" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:2" cx="1123.2" cy="1708.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:2" cx="1187.2" cy="1452.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:2" cx="1187.2" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:2" cx="1187.2" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:2" cx="1187.2" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:2" cx="1251.2" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:2" cx="1251.2" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:2" cx="995.2" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:2" cx="995.2" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:2" cx="1059.2" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:2" cx="1059.2" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:2" cx="1059.2" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:2" cx="1059.2" cy="2166.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:2" cx="1123.2" cy="1910.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:2" cx="1123.2" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:2" cx="1123.2" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:2" cx="1123.2" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:2" cx="1123.2" cy="2166.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:2" cx="1187.2" cy="1910.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:2" cx="1187.2" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:2" cx="1187.2" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:2" cx="1187.2" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:2" cx="1251.2" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:2" cx="1251.2" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:2" cx="995.2" cy="2432" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:2" cx="995.2" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:2" cx="1059.2" cy="2432" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:2" cx="1059.2" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:2" cx="1059.2" cy="2560" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:2" cx="1059.2" cy="2624" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:2" cx="1123.2" cy="2368" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:2" cx="1123.2" cy="2432" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:2" cx="1123.2" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:2" cx="1123.2" cy="2560" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:2" cx="1123.2" cy="2624" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:2" cx="1187.2" cy="2368" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:2" cx="1187.2" cy="2432" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:2" cx="1187.2" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:2" cx="1187.2" cy="2560" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:2" cx="1251.2" cy="2496" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:2" cx="1251.2" cy="2560" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:3" cx="1452.8" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:3" cx="1452.8" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:3" cx="1516.8" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:3" cx="1516.8" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:3" cx="1516.8" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:3" cx="1516.8" cy="336" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:3" cx="1580.8" cy="80" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:3" cx="1580.8" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:3" cx="1580.8" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:3" cx="1580.8" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:3" cx="1580.8" cy="336" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:3" cx="1644.8" cy="80" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:3" cx="1644.8" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:3" cx="1644.8" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:3" cx="1644.8" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:3" cx="1708.8" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:3" cx="1708.8" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:3" cx="1452.8" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:3" cx="1452.8" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:3" cx="1516.8" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:3" cx="1516.8" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:3" cx="1516.8" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:3" cx="1516.8" cy="793.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:3" cx="1580.8" cy="537.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:3" cx="1580.8" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:3" cx="1580.8" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:3" cx="1580.8" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:3" cx="1580.8" cy="793.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:3" cx="1644.8" cy="537.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:3" cx="1644.8" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:3" cx="1644.8" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:3" cx="1644.8" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:3" cx="1708.8" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:3" cx="1708.8" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:3" cx="1452.8" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:3" cx="1452.8" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:3" cx="1516.8" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:3" cx="1516.8" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:3" cx="1516.8" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:3" cx="1516.8" cy="1251.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:3" cx="1580.8" cy="995.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:3" cx="1580.8" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:3" cx="1580.8" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:3" cx="1580.8" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:3" cx="1580.8" cy="1251.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:3" cx="1644.8" cy="995.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:3" cx="1644.8" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:3" cx="1644.8" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:3" cx="1644.8" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:3" cx="1708.8" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:3" cx="1708.8" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:3" cx="1452.8" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:3" cx="1452.8" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:3" cx="1516.8" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:3" cx="1516.8" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:3" cx="1516.8" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:3" cx="1516.8" cy="1708.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:3" cx="1580.8" cy="1452.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:3" cx="1580.8" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:3" cx="1580.8" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:3" cx="1580.8" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:3" cx="1580.8" cy="1708.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:3" cx="1644.8" cy="1452.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:3" cx="1644.8" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:3" cx="1644.8" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:3" cx="1644.8" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:3" cx="1708.8" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:3" cx="1708.8" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:3" cx="1452.8" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:3" cx="1452.8" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:3" cx="1516.8" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:3" cx="1516.8" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:3" cx="1516.8" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:3" cx="1516.8" cy="2166.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:3" cx="1580.8" cy="1910.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:3" cx="1580.8" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:3" cx="1580.8" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:3" cx="1580.8" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:3" cx="1580.8" cy="2166.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:3" cx="1644.8" cy="1910.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:3" cx="1644.8" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:3" cx="1644.8" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:3" cx="1644.8" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:3" cx="1708.8" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:3" cx="1708.8" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:4" cx="1910.4" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:4" cx="1910.4" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:4" cx="1974.4" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:4" cx="1974.4" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:4" cx="1974.4" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:4" cx="1974.4" cy="336" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:4" cx="2038.4" cy="80" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:4" cx="2038.4" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:4" cx="2038.4" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:4" cx="2038.4" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:4" cx="2038.4" cy="336" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:4" cx="2102.4" cy="80" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:4" cx="2102.4" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:4" cx="2102.4" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:4" cx="2102.4" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:4" cx="2166.4" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:4" cx="2166.4" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:4" cx="1910.4" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:4" cx="1910.4" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:4" cx="1974.4" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:4" cx="1974.4" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:4" cx="1974.4" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:4" cx="1974.4" cy="793.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:4" cx="2038.4" cy="537.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:4" cx="2038.4" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:4" cx="2038.4" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:4" cx="2038.4" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:4" cx="2038.4" cy="793.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:4" cx="2102.4" cy="537.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:4" cx="2102.4" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:4" cx="2102.4" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:4" cx="2102.4" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:4" cx="2166.4" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:4" cx="2166.4" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:4" cx="1910.4" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:4" cx="1910.4" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:4" cx="1974.4" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:4" cx="1974.4" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:4" cx="1974.4" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:4" cx="1974.4" cy="1251.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:4" cx="2038.4" cy="995.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:4" cx="2038.4" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:4" cx="2038.4" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:4" cx="2038.4" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:4" cx="2038.4" cy="1251.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:4" cx="2102.4" cy="995.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:4" cx="2102.4" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:4" cx="2102.4" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:4" cx="2102.4" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:4" cx="2166.4" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:4" cx="2166.4" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:4" cx="1910.4" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:4" cx="1910.4" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:4" cx="1974.4" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:4" cx="1974.4" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:4" cx="1974.4" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:4" cx="1974.4" cy="1708.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:4" cx="2038.4" cy="1452.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:4" cx="2038.4" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:4" cx="2038.4" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:4" cx="2038.4" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:4" cx="2038.4" cy="1708.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:4" cx="2102.4" cy="1452.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:4" cx="2102.4" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:4" cx="2102.4" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:4" cx="2102.4" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:4" cx="2166.4" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:4" cx="2166.4" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:4" cx="1910.4" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:4" cx="1910.4" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:4" cx="1974.4" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:4" cx="1974.4" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:4" cx="1974.4" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:4" cx="1974.4" cy="2166.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:4" cx="2038.4" cy="1910.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:4" cx="2038.4" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:4" cx="2038.4" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:4" cx="2038.4" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:4" cx="2038.4" cy="2166.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:4" cx="2102.4" cy="1910.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:4" cx="2102.4" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:4" cx="2102.4" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:4" cx="2102.4" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:4" cx="2166.4" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:4" cx="2166.4" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:5" cx="2368" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:5" cx="2368" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:5" cx="2432" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:5" cx="2432" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:5" cx="2432" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:5" cx="2432" cy="336" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:5" cx="2496" cy="80" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:5" cx="2496" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:5" cx="2496" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:5" cx="2496" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:5" cx="2496" cy="336" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:5" cx="2560" cy="80" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:5" cx="2560" cy="144" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:5" cx="2560" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:5" cx="2560" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:5" cx="2624" cy="208" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:5" cx="2624" cy="272" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:5" cx="2368" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:5" cx="2368" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:5" cx="2432" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:5" cx="2432" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:5" cx="2432" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:5" cx="2432" cy="793.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:5" cx="2496" cy="537.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:5" cx="2496" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:5" cx="2496" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:5" cx="2496" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:5" cx="2496" cy="793.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:5" cx="2560" cy="537.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:5" cx="2560" cy="601.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:5" cx="2560" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:5" cx="2560" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:5" cx="2624" cy="665.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:5" cx="2624" cy="729.6" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:5" cx="2368" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:5" cx="2368" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:5" cx="2432" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:5" cx="2432" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:5" cx="2432" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:5" cx="2432" cy="1251.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:5" cx="2496" cy="995.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:5" cx="2496" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:5" cx="2496" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:5" cx="2496" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:5" cx="2496" cy="1251.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:5" cx="2560" cy="995.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:5" cx="2560" cy="1059.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:5" cx="2560" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:5" cx="2560" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:5" cx="2624" cy="1123.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:5" cx="2624" cy="1187.2" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:5" cx="2368" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:5" cx="2368" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:5" cx="2432" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:5" cx="2432" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:5" cx="2432" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:5" cx="2432" cy="1708.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:5" cx="2496" cy="1452.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:5" cx="2496" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:5" cx="2496" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:5" cx="2496" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:5" cx="2496" cy="1708.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:5" cx="2560" cy="1452.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:5" cx="2560" cy="1516.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:5" cx="2560" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:5" cx="2560" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:5" cx="2624" cy="1580.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:5" cx="2624" cy="1644.8" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:0:3_2:5" cx="2368" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:1:3_3:5" cx="2368" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:2:4_2:5" cx="2432" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:3:4_3:5" cx="2432" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:4:4_4:5" cx="2432" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:5:4_5:5" cx="2432" cy="2166.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:6:5_1:5" cx="2496" cy="1910.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:7:5_2:5" cx="2496" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:8:5_3:5" cx="2496" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:9:5_4:5" cx="2496" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:10:5_5:5" cx="2496" cy="2166.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:11:6_1:5" cx="2560" cy="1910.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:12:6_2:5" cx="2560" cy="1974.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:13:6_3:5" cx="2560" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:14:6_4:5" cx="2560" cy="2102.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:15:7_3:5" cx="2624" cy="2038.4" r="2" stroke="none" fill="black"/>
+<circle id="qubit_dot:16:7_4:5" cx="2624" cy="2102.4" r="2" stroke="none" fill="black"/>
+</g>
+<rect x="64" y="192" width="32" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="80" y="208">X<tspan baseline-shift="super" font-size="10">sweep</tspan></text>
+<rect x="128" y="128" width="32" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="144" y="144">X<tspan baseline-shift="super" font-size="10">sweep</tspan></text>
+<rect x="128" y="256" width="32" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="144" y="272">X<tspan baseline-shift="super" font-size="10">sweep</tspan></text>
+<rect x="192" y="64" width="32" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="208" y="80">X<tspan baseline-shift="super" font-size="10">sweep</tspan></text>
+<rect x="192" y="192" width="32" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="208" y="208">X<tspan baseline-shift="super" font-size="10">sweep</tspan></text>
+<rect x="192" y="320" width="32" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="208" y="336">X<tspan baseline-shift="super" font-size="10">sweep</tspan></text>
+<rect x="256" y="128" width="32" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="272" y="144">X<tspan baseline-shift="super" font-size="10">sweep</tspan></text>
+<rect x="256" y="256" width="32" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="272" y="272">X<tspan baseline-shift="super" font-size="10">sweep</tspan></text>
+<rect x="320" y="192" width="32" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="336" y="208">X<tspan baseline-shift="super" font-size="10">sweep</tspan></text>
+<rect x="649.6" y="128" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="144">H</text>
+<rect x="649.6" y="256" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="272">H</text>
+<rect x="713.6" y="64" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="80">H</text>
+<rect x="713.6" y="192" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="208">H</text>
+<rect x="777.6" y="256" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="793.6" y="272">H</text>
+<rect x="521.6" y="128" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="537.6" y="144">H</text>
+<rect x="585.6" y="192" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="208">H</text>
+<rect x="585.6" y="320" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="336">H</text>
+<rect x="585.6" y="256" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="272">H</text>
+<rect x="713.6" y="128" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="144">H</text>
+<rect x="713.6" y="256" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="272">H</text>
+<rect x="585.6" y="128" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="144">H</text>
+<path d="M1059.2,208 L995.2,208 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1059.2" cy="208" r="12" stroke="none" fill="black"/>
+<circle cx="995.2" cy="208" r="12" stroke="none" fill="black"/>
+<path d="M1123.2,144 L1059.2,144 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1123.2" cy="144" r="12" stroke="none" fill="black"/>
+<circle cx="1059.2" cy="144" r="12" stroke="none" fill="black"/>
+<path d="M1187.2,208 L1123.2,208 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1187.2" cy="208" r="12" stroke="none" fill="black"/>
+<circle cx="1123.2" cy="208" r="12" stroke="none" fill="black"/>
+<path d="M1123.2,272 L1059.2,272 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1123.2" cy="272" r="12" stroke="none" fill="black"/>
+<circle cx="1059.2" cy="272" r="12" stroke="none" fill="black"/>
+<path d="M1187.2,80 L1123.2,80 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1187.2" cy="80" r="12" stroke="none" fill="black"/>
+<circle cx="1123.2" cy="80" r="12" stroke="none" fill="black"/>
+<path d="M1251.2,272 L1187.2,272 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1251.2" cy="272" r="12" stroke="none" fill="black"/>
+<circle cx="1187.2" cy="272" r="12" stroke="none" fill="black"/>
+<rect x="1500.8" y="256" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="272">H</text>
+<rect x="1628.8" y="256" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="272">H</text>
+<rect x="1564.8" y="64" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="80">H</text>
+<rect x="1564.8" y="320" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="336">H</text>
+<rect x="1564.8" y="192" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="208">H</text>
+<rect x="1500.8" y="128" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="144">H</text>
+<rect x="1628.8" y="128" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="144">H</text>
+<rect x="1692.8" y="192" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1708.8" y="208">H</text>
+<rect x="1436.8" y="192" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1452.8" y="208">H</text>
+<rect x="1564.8" y="128" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="144">X</text>
+<rect x="1564.8" y="256" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="272">X</text>
+<rect x="1628.8" y="64" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="80">X</text>
+<rect x="1628.8" y="192" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="208">X</text>
+<rect x="1692.8" y="256" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1708.8" y="272">X</text>
+<rect x="1436.8" y="128" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1452.8" y="144">X</text>
+<rect x="1500.8" y="192" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="208">X</text>
+<rect x="1500.8" y="320" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="336">X</text>
+<path d="M2166.4,272 L2166.4,208 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2166.4" cy="272" r="12" stroke="none" fill="black"/>
+<circle cx="2166.4" cy="208" r="12" stroke="none" fill="black"/>
+<path d="M2102.4,80 L2102.4,144 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2102.4" cy="80" r="12" stroke="none" fill="black"/>
+<circle cx="2102.4" cy="144" r="12" stroke="none" fill="black"/>
+<path d="M2038.4,272 L2038.4,208 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2038.4" cy="272" r="12" stroke="none" fill="black"/>
+<circle cx="2038.4" cy="208" r="12" stroke="none" fill="black"/>
+<path d="M2102.4,208 L2102.4,272 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2102.4" cy="208" r="12" stroke="none" fill="black"/>
+<circle cx="2102.4" cy="272" r="12" stroke="none" fill="black"/>
+<path d="M2038.4,144 L2038.4,80 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2038.4" cy="144" r="12" stroke="none" fill="black"/>
+<circle cx="2038.4" cy="80" r="12" stroke="none" fill="black"/>
+<path d="M1974.4,208 L1974.4,272 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1974.4" cy="208" r="12" stroke="none" fill="black"/>
+<circle cx="1974.4" cy="272" r="12" stroke="none" fill="black"/>
+<rect x="2480" y="128" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="144">X</text>
+<rect x="2416" y="256" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="272">X</text>
+<rect x="2480" y="256" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="272">X</text>
+<rect x="2544" y="256" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="272">X</text>
+<rect x="2544" y="64" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="80">X</text>
+<rect x="2544" y="192" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="208">X</text>
+<rect x="2608" y="256" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2624" y="272">X</text>
+<rect x="2480" y="64" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="80">X</text>
+<rect x="2352" y="128" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2368" y="144">X</text>
+<rect x="2416" y="192" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="208">X</text>
+<rect x="2416" y="320" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="336">X</text>
+<rect x="2480" y="320" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="336">X</text>
+<rect x="2480" y="192" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="208">X</text>
+<rect x="2416" y="128" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="144">X</text>
+<rect x="2544" y="128" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="144">X</text>
+<rect x="2608" y="192" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2624" y="208">X</text>
+<rect x="2352" y="192" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2368" y="208">X</text>
+<path d="M208,601.6 L208,665.6 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="208" cy="601.6" r="12" stroke="none" fill="black"/>
+<circle cx="208" cy="665.6" r="12" stroke="none" fill="black"/>
+<path d="M144,665.6 L144,601.6 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="144" cy="665.6" r="12" stroke="none" fill="black"/>
+<circle cx="144" cy="601.6" r="12" stroke="none" fill="black"/>
+<path d="M144,793.6 L144,729.6 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="144" cy="793.6" r="12" stroke="none" fill="black"/>
+<circle cx="144" cy="729.6" r="12" stroke="none" fill="black"/>
+<path d="M208,729.6 L208,793.6 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="208" cy="729.6" r="12" stroke="none" fill="black"/>
+<circle cx="208" cy="793.6" r="12" stroke="none" fill="black"/>
+<path d="M272,665.6 L272,601.6 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="272" cy="665.6" r="12" stroke="none" fill="black"/>
+<circle cx="272" cy="601.6" r="12" stroke="none" fill="black"/>
+<path d="M80,601.6 L80,665.6 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="80" cy="601.6" r="12" stroke="none" fill="black"/>
+<circle cx="80" cy="665.6" r="12" stroke="none" fill="black"/>
+<rect x="585.6" y="713.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="729.6">H</text>
+<rect x="713.6" y="713.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="729.6">H</text>
+<rect x="649.6" y="521.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="537.6">H</text>
+<rect x="649.6" y="777.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="793.6">H</text>
+<rect x="649.6" y="649.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="665.6">H</text>
+<rect x="585.6" y="585.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="601.6">H</text>
+<rect x="713.6" y="585.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="601.6">H</text>
+<rect x="777.6" y="649.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="793.6" y="665.6">H</text>
+<rect x="521.6" y="649.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="537.6" y="665.6">H</text>
+<rect x="649.6" y="585.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="601.6">X</text>
+<rect x="649.6" y="713.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="729.6">X</text>
+<rect x="713.6" y="521.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="537.6">X</text>
+<rect x="713.6" y="649.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="665.6">X</text>
+<rect x="777.6" y="713.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="793.6" y="729.6">X</text>
+<rect x="521.6" y="585.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="537.6" y="601.6">X</text>
+<rect x="585.6" y="649.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="665.6">X</text>
+<rect x="585.6" y="777.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="793.6">X</text>
+<path d="M1059.2,665.6 L1123.2,665.6 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1059.2" cy="665.6" r="12" stroke="none" fill="black"/>
+<circle cx="1123.2" cy="665.6" r="12" stroke="none" fill="black"/>
+<path d="M1123.2,601.6 L1187.2,601.6 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1123.2" cy="601.6" r="12" stroke="none" fill="black"/>
+<circle cx="1187.2" cy="601.6" r="12" stroke="none" fill="black"/>
+<path d="M1187.2,665.6 L1251.2,665.6 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1187.2" cy="665.6" r="12" stroke="none" fill="black"/>
+<circle cx="1251.2" cy="665.6" r="12" stroke="none" fill="black"/>
+<path d="M1059.2,793.6 L1123.2,793.6 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1059.2" cy="793.6" r="12" stroke="none" fill="black"/>
+<circle cx="1123.2" cy="793.6" r="12" stroke="none" fill="black"/>
+<path d="M995.2,601.6 L1059.2,601.6 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="995.2" cy="601.6" r="12" stroke="none" fill="black"/>
+<circle cx="1059.2" cy="601.6" r="12" stroke="none" fill="black"/>
+<path d="M1123.2,729.6 L1187.2,729.6 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1123.2" cy="729.6" r="12" stroke="none" fill="black"/>
+<circle cx="1187.2" cy="729.6" r="12" stroke="none" fill="black"/>
+<rect x="1564.8" y="585.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="601.6">H</text>
+<rect x="1564.8" y="713.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="729.6">H</text>
+<rect x="1628.8" y="521.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="537.6">H</text>
+<rect x="1628.8" y="649.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="665.6">H</text>
+<rect x="1692.8" y="713.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1708.8" y="729.6">H</text>
+<rect x="1436.8" y="585.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1452.8" y="601.6">H</text>
+<rect x="1500.8" y="649.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="665.6">H</text>
+<rect x="1500.8" y="777.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="793.6">H</text>
+<rect x="1500.8" y="713.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="729.6">X</text>
+<rect x="1628.8" y="713.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="729.6">X</text>
+<rect x="1564.8" y="521.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="537.6">X</text>
+<rect x="1564.8" y="777.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="793.6">X</text>
+<rect x="1564.8" y="649.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="665.6">X</text>
+<rect x="1500.8" y="585.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="601.6">X</text>
+<rect x="1628.8" y="585.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="601.6">X</text>
+<rect x="1692.8" y="649.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1708.8" y="665.6">X</text>
+<rect x="1436.8" y="649.6" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1452.8" y="665.6">X</text>
+<rect x="1894.4" y="585.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1910.4" y="601.6" fill="white">M</text>
+<rect x="1958.4" y="649.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1974.4" y="665.6" fill="white">M</text>
+<rect x="1958.4" y="777.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1974.4" y="793.6" fill="white">M</text>
+<rect x="2022.4" y="585.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2038.4" y="601.6" fill="white">M</text>
+<rect x="2022.4" y="713.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2038.4" y="729.6" fill="white">M</text>
+<rect x="2086.4" y="521.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2102.4" y="537.6" fill="white">M</text>
+<rect x="2086.4" y="649.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2102.4" y="665.6" fill="white">M</text>
+<rect x="2150.4" y="713.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2166.4" y="729.6" fill="white">M</text>
+<rect x="2480" y="585.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="601.6" fill="white">R</text>
+<rect x="2480" y="713.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="729.6" fill="white">R</text>
+<rect x="2544" y="521.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="537.6" fill="white">R</text>
+<rect x="2544" y="649.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="665.6" fill="white">R</text>
+<rect x="2352" y="585.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2368" y="601.6" fill="white">R</text>
+<rect x="2608" y="713.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2624" y="729.6" fill="white">R</text>
+<rect x="2416" y="649.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="665.6" fill="white">R</text>
+<rect x="2416" y="777.6" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="793.6" fill="white">R</text>
+<rect x="192" y="1043.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="208" y="1059.2">H</text>
+<rect x="192" y="1171.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="208" y="1187.2">H</text>
+<rect x="256" y="979.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="272" y="995.2">H</text>
+<rect x="256" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="272" y="1123.2">H</text>
+<rect x="320" y="1171.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="336" y="1187.2">H</text>
+<rect x="64" y="1043.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="80" y="1059.2">H</text>
+<rect x="128" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="144" y="1123.2">H</text>
+<rect x="128" y="1235.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="144" y="1251.2">H</text>
+<rect x="128" y="1171.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="144" y="1187.2">X</text>
+<rect x="256" y="1171.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="272" y="1187.2">X</text>
+<rect x="192" y="979.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="208" y="995.2">X</text>
+<rect x="192" y="1235.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="208" y="1251.2">X</text>
+<rect x="192" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="208" y="1123.2">X</text>
+<rect x="128" y="1043.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="144" y="1059.2">X</text>
+<rect x="256" y="1043.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="272" y="1059.2">X</text>
+<rect x="320" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="336" y="1123.2">X</text>
+<rect x="64" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="80" y="1123.2">X</text>
+<path d="M601.6,1123.2 L537.6,1123.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="601.6" cy="1123.2" r="12" stroke="none" fill="black"/>
+<circle cx="537.6" cy="1123.2" r="12" stroke="none" fill="black"/>
+<path d="M665.6,1059.2 L601.6,1059.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="665.6" cy="1059.2" r="12" stroke="none" fill="black"/>
+<circle cx="601.6" cy="1059.2" r="12" stroke="none" fill="black"/>
+<path d="M729.6,1123.2 L665.6,1123.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="729.6" cy="1123.2" r="12" stroke="none" fill="black"/>
+<circle cx="665.6" cy="1123.2" r="12" stroke="none" fill="black"/>
+<path d="M665.6,1187.2 L601.6,1187.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="665.6" cy="1187.2" r="12" stroke="none" fill="black"/>
+<circle cx="601.6" cy="1187.2" r="12" stroke="none" fill="black"/>
+<path d="M729.6,995.2 L665.6,995.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="729.6" cy="995.2" r="12" stroke="none" fill="black"/>
+<circle cx="665.6" cy="995.2" r="12" stroke="none" fill="black"/>
+<path d="M793.6,1187.2 L729.6,1187.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="793.6" cy="1187.2" r="12" stroke="none" fill="black"/>
+<circle cx="729.6" cy="1187.2" r="12" stroke="none" fill="black"/>
+<rect x="1043.2" y="1171.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1059.2" y="1187.2">H</text>
+<rect x="1171.2" y="1171.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1187.2" y="1187.2">H</text>
+<rect x="1107.2" y="979.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="995.2">H</text>
+<rect x="1107.2" y="1235.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="1251.2">H</text>
+<rect x="1107.2" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="1123.2">H</text>
+<rect x="1043.2" y="1043.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1059.2" y="1059.2">H</text>
+<rect x="1171.2" y="1043.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1187.2" y="1059.2">H</text>
+<rect x="1235.2" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1251.2" y="1123.2">H</text>
+<rect x="979.2" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="995.2" y="1123.2">H</text>
+<rect x="1107.2" y="1043.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="1059.2">X</text>
+<rect x="1107.2" y="1171.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="1187.2">X</text>
+<rect x="1171.2" y="979.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1187.2" y="995.2">X</text>
+<rect x="1171.2" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1187.2" y="1123.2">X</text>
+<rect x="1235.2" y="1171.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1251.2" y="1187.2">X</text>
+<rect x="979.2" y="1043.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="995.2" y="1059.2">X</text>
+<rect x="1043.2" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1059.2" y="1123.2">X</text>
+<rect x="1043.2" y="1235.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1059.2" y="1251.2">X</text>
+<path d="M1708.8,1187.2 L1708.8,1123.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1708.8" cy="1187.2" r="12" stroke="none" fill="black"/>
+<circle cx="1708.8" cy="1123.2" r="12" stroke="none" fill="black"/>
+<path d="M1644.8,995.2 L1644.8,1059.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1644.8" cy="995.2" r="12" stroke="none" fill="black"/>
+<circle cx="1644.8" cy="1059.2" r="12" stroke="none" fill="black"/>
+<path d="M1580.8,1187.2 L1580.8,1123.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1580.8" cy="1187.2" r="12" stroke="none" fill="black"/>
+<circle cx="1580.8" cy="1123.2" r="12" stroke="none" fill="black"/>
+<path d="M1644.8,1123.2 L1644.8,1187.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1644.8" cy="1123.2" r="12" stroke="none" fill="black"/>
+<circle cx="1644.8" cy="1187.2" r="12" stroke="none" fill="black"/>
+<path d="M1580.8,1059.2 L1580.8,995.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1580.8" cy="1059.2" r="12" stroke="none" fill="black"/>
+<circle cx="1580.8" cy="995.2" r="12" stroke="none" fill="black"/>
+<path d="M1516.8,1123.2 L1516.8,1187.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1516.8" cy="1123.2" r="12" stroke="none" fill="black"/>
+<circle cx="1516.8" cy="1187.2" r="12" stroke="none" fill="black"/>
+<rect x="2022.4" y="1043.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2038.4" y="1059.2">X</text>
+<rect x="1958.4" y="1171.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1974.4" y="1187.2">X</text>
+<rect x="2022.4" y="1171.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2038.4" y="1187.2">X</text>
+<rect x="2086.4" y="1171.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2102.4" y="1187.2">X</text>
+<rect x="2086.4" y="979.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2102.4" y="995.2">X</text>
+<rect x="2086.4" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2102.4" y="1123.2">X</text>
+<rect x="2150.4" y="1171.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2166.4" y="1187.2">X</text>
+<rect x="2022.4" y="979.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2038.4" y="995.2">X</text>
+<rect x="1894.4" y="1043.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1910.4" y="1059.2">X</text>
+<rect x="1958.4" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1974.4" y="1123.2">X</text>
+<rect x="1958.4" y="1235.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1974.4" y="1251.2">X</text>
+<rect x="2022.4" y="1235.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2038.4" y="1251.2">X</text>
+<rect x="2022.4" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2038.4" y="1123.2">X</text>
+<rect x="1958.4" y="1043.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1974.4" y="1059.2">X</text>
+<rect x="2086.4" y="1043.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2102.4" y="1059.2">X</text>
+<rect x="2150.4" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2166.4" y="1123.2">X</text>
+<rect x="1894.4" y="1107.2" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1910.4" y="1123.2">X</text>
+<path d="M2496,1059.2 L2496,1123.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2496" cy="1059.2" r="12" stroke="none" fill="black"/>
+<circle cx="2496" cy="1123.2" r="12" stroke="none" fill="black"/>
+<path d="M2432,1123.2 L2432,1059.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2432" cy="1123.2" r="12" stroke="none" fill="black"/>
+<circle cx="2432" cy="1059.2" r="12" stroke="none" fill="black"/>
+<path d="M2432,1251.2 L2432,1187.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2432" cy="1251.2" r="12" stroke="none" fill="black"/>
+<circle cx="2432" cy="1187.2" r="12" stroke="none" fill="black"/>
+<path d="M2496,1187.2 L2496,1251.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2496" cy="1187.2" r="12" stroke="none" fill="black"/>
+<circle cx="2496" cy="1251.2" r="12" stroke="none" fill="black"/>
+<path d="M2560,1123.2 L2560,1059.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2560" cy="1123.2" r="12" stroke="none" fill="black"/>
+<circle cx="2560" cy="1059.2" r="12" stroke="none" fill="black"/>
+<path d="M2368,1059.2 L2368,1123.2 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2368" cy="1059.2" r="12" stroke="none" fill="black"/>
+<circle cx="2368" cy="1123.2" r="12" stroke="none" fill="black"/>
+<rect x="128" y="1628.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="144" y="1644.8">H</text>
+<rect x="256" y="1628.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="272" y="1644.8">H</text>
+<rect x="192" y="1436.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="208" y="1452.8">H</text>
+<rect x="192" y="1692.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="208" y="1708.8">H</text>
+<rect x="192" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="208" y="1580.8">H</text>
+<rect x="128" y="1500.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="144" y="1516.8">H</text>
+<rect x="256" y="1500.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="272" y="1516.8">H</text>
+<rect x="320" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="336" y="1580.8">H</text>
+<rect x="64" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="80" y="1580.8">H</text>
+<rect x="192" y="1500.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="208" y="1516.8">X</text>
+<rect x="192" y="1628.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="208" y="1644.8">X</text>
+<rect x="256" y="1436.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="272" y="1452.8">X</text>
+<rect x="256" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="272" y="1580.8">X</text>
+<rect x="320" y="1628.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="336" y="1644.8">X</text>
+<rect x="64" y="1500.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="80" y="1516.8">X</text>
+<rect x="128" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="144" y="1580.8">X</text>
+<rect x="128" y="1692.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="144" y="1708.8">X</text>
+<path d="M601.6,1580.8 L665.6,1580.8 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="601.6" cy="1580.8" r="12" stroke="none" fill="black"/>
+<circle cx="665.6" cy="1580.8" r="12" stroke="none" fill="black"/>
+<path d="M665.6,1516.8 L729.6,1516.8 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="665.6" cy="1516.8" r="12" stroke="none" fill="black"/>
+<circle cx="729.6" cy="1516.8" r="12" stroke="none" fill="black"/>
+<path d="M729.6,1580.8 L793.6,1580.8 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="729.6" cy="1580.8" r="12" stroke="none" fill="black"/>
+<circle cx="793.6" cy="1580.8" r="12" stroke="none" fill="black"/>
+<path d="M601.6,1708.8 L665.6,1708.8 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="601.6" cy="1708.8" r="12" stroke="none" fill="black"/>
+<circle cx="665.6" cy="1708.8" r="12" stroke="none" fill="black"/>
+<path d="M537.6,1516.8 L601.6,1516.8 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="537.6" cy="1516.8" r="12" stroke="none" fill="black"/>
+<circle cx="601.6" cy="1516.8" r="12" stroke="none" fill="black"/>
+<path d="M665.6,1644.8 L729.6,1644.8 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="665.6" cy="1644.8" r="12" stroke="none" fill="black"/>
+<circle cx="729.6" cy="1644.8" r="12" stroke="none" fill="black"/>
+<rect x="1107.2" y="1500.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="1516.8">H</text>
+<rect x="1107.2" y="1628.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="1644.8">H</text>
+<rect x="1171.2" y="1436.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1187.2" y="1452.8">H</text>
+<rect x="1171.2" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1187.2" y="1580.8">H</text>
+<rect x="1235.2" y="1628.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1251.2" y="1644.8">H</text>
+<rect x="979.2" y="1500.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="995.2" y="1516.8">H</text>
+<rect x="1043.2" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1059.2" y="1580.8">H</text>
+<rect x="1043.2" y="1692.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1059.2" y="1708.8">H</text>
+<rect x="1043.2" y="1628.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1059.2" y="1644.8">X</text>
+<rect x="1171.2" y="1628.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1187.2" y="1644.8">X</text>
+<rect x="1107.2" y="1436.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="1452.8">X</text>
+<rect x="1107.2" y="1692.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="1708.8">X</text>
+<rect x="1107.2" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="1580.8">X</text>
+<rect x="1043.2" y="1500.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1059.2" y="1516.8">X</text>
+<rect x="1171.2" y="1500.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1187.2" y="1516.8">X</text>
+<rect x="1235.2" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1251.2" y="1580.8">X</text>
+<rect x="979.2" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="995.2" y="1580.8">X</text>
+<rect x="1436.8" y="1500.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1452.8" y="1516.8" fill="white">M</text>
+<rect x="1500.8" y="1564.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="1580.8" fill="white">M</text>
+<rect x="1500.8" y="1692.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="1708.8" fill="white">M</text>
+<rect x="1564.8" y="1500.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="1516.8" fill="white">M</text>
+<rect x="1564.8" y="1628.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="1644.8" fill="white">M</text>
+<rect x="1628.8" y="1436.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="1452.8" fill="white">M</text>
+<rect x="1628.8" y="1564.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="1580.8" fill="white">M</text>
+<rect x="1692.8" y="1628.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1708.8" y="1644.8" fill="white">M</text>
+<rect x="2022.4" y="1500.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2038.4" y="1516.8" fill="white">R</text>
+<rect x="2022.4" y="1628.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2038.4" y="1644.8" fill="white">R</text>
+<rect x="2086.4" y="1436.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2102.4" y="1452.8" fill="white">R</text>
+<rect x="2086.4" y="1564.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2102.4" y="1580.8" fill="white">R</text>
+<rect x="1894.4" y="1500.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1910.4" y="1516.8" fill="white">R</text>
+<rect x="2150.4" y="1628.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2166.4" y="1644.8" fill="white">R</text>
+<rect x="1958.4" y="1564.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1974.4" y="1580.8" fill="white">R</text>
+<rect x="1958.4" y="1692.8" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1974.4" y="1708.8" fill="white">R</text>
+<rect x="2480" y="1500.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="1516.8">H</text>
+<rect x="2480" y="1628.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="1644.8">H</text>
+<rect x="2544" y="1436.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="1452.8">H</text>
+<rect x="2544" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="1580.8">H</text>
+<rect x="2608" y="1628.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2624" y="1644.8">H</text>
+<rect x="2352" y="1500.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2368" y="1516.8">H</text>
+<rect x="2416" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="1580.8">H</text>
+<rect x="2416" y="1692.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="1708.8">H</text>
+<rect x="2416" y="1628.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="1644.8">X</text>
+<rect x="2544" y="1628.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="1644.8">X</text>
+<rect x="2480" y="1436.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="1452.8">X</text>
+<rect x="2480" y="1692.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="1708.8">X</text>
+<rect x="2480" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="1580.8">X</text>
+<rect x="2416" y="1500.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="1516.8">X</text>
+<rect x="2544" y="1500.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="1516.8">X</text>
+<rect x="2608" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2624" y="1580.8">X</text>
+<rect x="2352" y="1564.8" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2368" y="1580.8">X</text>
+<path d="M144,2038.4 L80,2038.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="144" cy="2038.4" r="12" stroke="none" fill="black"/>
+<circle cx="80" cy="2038.4" r="12" stroke="none" fill="black"/>
+<path d="M208,1974.4 L144,1974.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="208" cy="1974.4" r="12" stroke="none" fill="black"/>
+<circle cx="144" cy="1974.4" r="12" stroke="none" fill="black"/>
+<path d="M272,2038.4 L208,2038.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="272" cy="2038.4" r="12" stroke="none" fill="black"/>
+<circle cx="208" cy="2038.4" r="12" stroke="none" fill="black"/>
+<path d="M208,2102.4 L144,2102.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="208" cy="2102.4" r="12" stroke="none" fill="black"/>
+<circle cx="144" cy="2102.4" r="12" stroke="none" fill="black"/>
+<path d="M272,1910.4 L208,1910.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="272" cy="1910.4" r="12" stroke="none" fill="black"/>
+<circle cx="208" cy="1910.4" r="12" stroke="none" fill="black"/>
+<path d="M336,2102.4 L272,2102.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="336" cy="2102.4" r="12" stroke="none" fill="black"/>
+<circle cx="272" cy="2102.4" r="12" stroke="none" fill="black"/>
+<rect x="585.6" y="2086.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="2102.4">H</text>
+<rect x="713.6" y="2086.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="2102.4">H</text>
+<rect x="649.6" y="1894.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="1910.4">H</text>
+<rect x="649.6" y="2150.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="2166.4">H</text>
+<rect x="649.6" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="2038.4">H</text>
+<rect x="585.6" y="1958.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="1974.4">H</text>
+<rect x="713.6" y="1958.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="1974.4">H</text>
+<rect x="777.6" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="793.6" y="2038.4">H</text>
+<rect x="521.6" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="537.6" y="2038.4">H</text>
+<rect x="649.6" y="1958.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="1974.4">X</text>
+<rect x="649.6" y="2086.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="2102.4">X</text>
+<rect x="713.6" y="1894.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="1910.4">X</text>
+<rect x="713.6" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="2038.4">X</text>
+<rect x="777.6" y="2086.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="793.6" y="2102.4">X</text>
+<rect x="521.6" y="1958.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="537.6" y="1974.4">X</text>
+<rect x="585.6" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="2038.4">X</text>
+<rect x="585.6" y="2150.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="2166.4">X</text>
+<path d="M1251.2,2102.4 L1251.2,2038.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1251.2" cy="2102.4" r="12" stroke="none" fill="black"/>
+<circle cx="1251.2" cy="2038.4" r="12" stroke="none" fill="black"/>
+<path d="M1187.2,1910.4 L1187.2,1974.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1187.2" cy="1910.4" r="12" stroke="none" fill="black"/>
+<circle cx="1187.2" cy="1974.4" r="12" stroke="none" fill="black"/>
+<path d="M1123.2,2102.4 L1123.2,2038.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1123.2" cy="2102.4" r="12" stroke="none" fill="black"/>
+<circle cx="1123.2" cy="2038.4" r="12" stroke="none" fill="black"/>
+<path d="M1187.2,2038.4 L1187.2,2102.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1187.2" cy="2038.4" r="12" stroke="none" fill="black"/>
+<circle cx="1187.2" cy="2102.4" r="12" stroke="none" fill="black"/>
+<path d="M1123.2,1974.4 L1123.2,1910.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1123.2" cy="1974.4" r="12" stroke="none" fill="black"/>
+<circle cx="1123.2" cy="1910.4" r="12" stroke="none" fill="black"/>
+<path d="M1059.2,2038.4 L1059.2,2102.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1059.2" cy="2038.4" r="12" stroke="none" fill="black"/>
+<circle cx="1059.2" cy="2102.4" r="12" stroke="none" fill="black"/>
+<rect x="1564.8" y="1958.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="1974.4">X</text>
+<rect x="1500.8" y="2086.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="2102.4">X</text>
+<rect x="1564.8" y="2086.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="2102.4">X</text>
+<rect x="1628.8" y="2086.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="2102.4">X</text>
+<rect x="1628.8" y="1894.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="1910.4">X</text>
+<rect x="1628.8" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="2038.4">X</text>
+<rect x="1692.8" y="2086.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1708.8" y="2102.4">X</text>
+<rect x="1564.8" y="1894.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="1910.4">X</text>
+<rect x="1436.8" y="1958.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1452.8" y="1974.4">X</text>
+<rect x="1500.8" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="2038.4">X</text>
+<rect x="1500.8" y="2150.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="2166.4">X</text>
+<rect x="1564.8" y="2150.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="2166.4">X</text>
+<rect x="1564.8" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1580.8" y="2038.4">X</text>
+<rect x="1500.8" y="1958.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1516.8" y="1974.4">X</text>
+<rect x="1628.8" y="1958.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1644.8" y="1974.4">X</text>
+<rect x="1692.8" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1708.8" y="2038.4">X</text>
+<rect x="1436.8" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1452.8" y="2038.4">X</text>
+<path d="M2038.4,1974.4 L2038.4,2038.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2038.4" cy="1974.4" r="12" stroke="none" fill="black"/>
+<circle cx="2038.4" cy="2038.4" r="12" stroke="none" fill="black"/>
+<path d="M1974.4,2038.4 L1974.4,1974.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1974.4" cy="2038.4" r="12" stroke="none" fill="black"/>
+<circle cx="1974.4" cy="1974.4" r="12" stroke="none" fill="black"/>
+<path d="M1974.4,2166.4 L1974.4,2102.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1974.4" cy="2166.4" r="12" stroke="none" fill="black"/>
+<circle cx="1974.4" cy="2102.4" r="12" stroke="none" fill="black"/>
+<path d="M2038.4,2102.4 L2038.4,2166.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2038.4" cy="2102.4" r="12" stroke="none" fill="black"/>
+<circle cx="2038.4" cy="2166.4" r="12" stroke="none" fill="black"/>
+<path d="M2102.4,2038.4 L2102.4,1974.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="2102.4" cy="2038.4" r="12" stroke="none" fill="black"/>
+<circle cx="2102.4" cy="1974.4" r="12" stroke="none" fill="black"/>
+<path d="M1910.4,1974.4 L1910.4,2038.4 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="1910.4" cy="1974.4" r="12" stroke="none" fill="black"/>
+<circle cx="1910.4" cy="2038.4" r="12" stroke="none" fill="black"/>
+<rect x="2416" y="2086.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="2102.4">H</text>
+<rect x="2544" y="2086.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="2102.4">H</text>
+<rect x="2480" y="1894.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="1910.4">H</text>
+<rect x="2480" y="2150.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="2166.4">H</text>
+<rect x="2480" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="2038.4">H</text>
+<rect x="2416" y="1958.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="1974.4">H</text>
+<rect x="2544" y="1958.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="1974.4">H</text>
+<rect x="2608" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2624" y="2038.4">H</text>
+<rect x="2352" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2368" y="2038.4">H</text>
+<rect x="2480" y="1958.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="1974.4">X</text>
+<rect x="2480" y="2086.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2496" y="2102.4">X</text>
+<rect x="2544" y="1894.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="1910.4">X</text>
+<rect x="2544" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2560" y="2038.4">X</text>
+<rect x="2608" y="2086.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2624" y="2102.4">X</text>
+<rect x="2352" y="1958.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2368" y="1974.4">X</text>
+<rect x="2416" y="2022.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="2038.4">X</text>
+<rect x="2416" y="2150.4" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2432" y="2166.4">X</text>
+<path d="M144,2496 L208,2496 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="144" cy="2496" r="12" stroke="none" fill="black"/>
+<circle cx="208" cy="2496" r="12" stroke="none" fill="black"/>
+<path d="M208,2432 L272,2432 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="208" cy="2432" r="12" stroke="none" fill="black"/>
+<circle cx="272" cy="2432" r="12" stroke="none" fill="black"/>
+<path d="M272,2496 L336,2496 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="272" cy="2496" r="12" stroke="none" fill="black"/>
+<circle cx="336" cy="2496" r="12" stroke="none" fill="black"/>
+<path d="M144,2624 L208,2624 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="144" cy="2624" r="12" stroke="none" fill="black"/>
+<circle cx="208" cy="2624" r="12" stroke="none" fill="black"/>
+<path d="M80,2432 L144,2432 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="80" cy="2432" r="12" stroke="none" fill="black"/>
+<circle cx="144" cy="2432" r="12" stroke="none" fill="black"/>
+<path d="M208,2560 L272,2560 " fill="none" stroke="black" stroke-width="5"/>
+<circle cx="208" cy="2560" r="12" stroke="none" fill="black"/>
+<circle cx="272" cy="2560" r="12" stroke="none" fill="black"/>
+<rect x="649.6" y="2416" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="2432">H</text>
+<rect x="649.6" y="2544" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="665.6" y="2560">H</text>
+<rect x="713.6" y="2352" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="2368">H</text>
+<rect x="713.6" y="2480" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="2496">H</text>
+<rect x="777.6" y="2544" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="793.6" y="2560">H</text>
+<rect x="521.6" y="2416" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="537.6" y="2432">H</text>
+<rect x="585.6" y="2480" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="2496">H</text>
+<rect x="585.6" y="2608" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="2624">H</text>
+<rect x="585.6" y="2544" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="2560">H</text>
+<rect x="713.6" y="2416" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="2432">H</text>
+<rect x="713.6" y="2544" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="729.6" y="2560">H</text>
+<rect x="585.6" y="2416" width="32" height="32" stroke="black" fill="white"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="601.6" y="2432">H</text>
+<rect x="979.2" y="2416" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="995.2" y="2432" fill="white">M</text>
+<rect x="1043.2" y="2480" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1059.2" y="2496" fill="white">M</text>
+<rect x="1043.2" y="2608" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1059.2" y="2624" fill="white">M</text>
+<rect x="1107.2" y="2416" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="2432" fill="white">M</text>
+<rect x="1107.2" y="2544" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="2560" fill="white">M</text>
+<rect x="1171.2" y="2352" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1187.2" y="2368" fill="white">M</text>
+<rect x="1171.2" y="2480" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1187.2" y="2496" fill="white">M</text>
+<rect x="1235.2" y="2544" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1251.2" y="2560" fill="white">M</text>
+<rect x="979.2" y="2480" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="995.2" y="2496" fill="white">M</text>
+<rect x="1043.2" y="2416" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1059.2" y="2432" fill="white">M</text>
+<rect x="1043.2" y="2544" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1059.2" y="2560" fill="white">M</text>
+<rect x="1107.2" y="2352" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="2368" fill="white">M</text>
+<rect x="1107.2" y="2480" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="2496" fill="white">M</text>
+<rect x="1107.2" y="2608" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1123.2" y="2624" fill="white">M</text>
+<rect x="1171.2" y="2416" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1187.2" y="2432" fill="white">M</text>
+<rect x="1171.2" y="2544" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1187.2" y="2560" fill="white">M</text>
+<rect x="1235.2" y="2480" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="1251.2" y="2496" fill="white">M</text>
+<g id="tick_borders">
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="208" y="-410">Tick 0</text>
+<rect id="tick_border:0:0_0:0" x="0" y="0" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="208" y="-867.6">Tick 1</text>
+<rect id="tick_border:1:0_1:1" x="457.6" y="0" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="208" y="-1325.2">Tick 2</text>
+<rect id="tick_border:2:0_2:2" x="915.2" y="0" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="208" y="-1782.8">Tick 3</text>
+<rect id="tick_border:3:0_3:3" x="1372.8" y="0" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="208" y="-2240.4">Tick 4</text>
+<rect id="tick_border:4:0_4:4" x="1830.4" y="0" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="208" y="-2698">Tick 5</text>
+<rect id="tick_border:5:0_5:5" x="2288" y="0" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="665.6" y="-410">Tick 6</text>
+<rect id="tick_border:6:1_0:6" x="0" y="457.6" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="665.6" y="-867.6">Tick 7</text>
+<rect id="tick_border:7:1_1:7" x="457.6" y="457.6" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="665.6" y="-1325.2">Tick 8</text>
+<rect id="tick_border:8:1_2:8" x="915.2" y="457.6" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="665.6" y="-1782.8">Tick 9</text>
+<rect id="tick_border:9:1_3:9" x="1372.8" y="457.6" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="665.6" y="-2240.4">Tick 10</text>
+<rect id="tick_border:10:1_4:10" x="1830.4" y="457.6" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="665.6" y="-2698">Tick 11</text>
+<rect id="tick_border:11:1_5:11" x="2288" y="457.6" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="1123.2" y="-410">Tick 12</text>
+<rect id="tick_border:12:2_0:12" x="0" y="915.2" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="1123.2" y="-867.6">Tick 13</text>
+<rect id="tick_border:13:2_1:13" x="457.6" y="915.2" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="1123.2" y="-1325.2">Tick 14</text>
+<rect id="tick_border:14:2_2:14" x="915.2" y="915.2" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="1123.2" y="-1782.8">Tick 15</text>
+<rect id="tick_border:15:2_3:15" x="1372.8" y="915.2" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="1123.2" y="-2240.4">Tick 16</text>
+<rect id="tick_border:16:2_4:16" x="1830.4" y="915.2" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="1123.2" y="-2698">Tick 17</text>
+<rect id="tick_border:17:2_5:17" x="2288" y="915.2" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="1580.8" y="-410">Tick 18</text>
+<rect id="tick_border:18:3_0:18" x="0" y="1372.8" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="1580.8" y="-867.6">Tick 19</text>
+<rect id="tick_border:19:3_1:19" x="457.6" y="1372.8" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="1580.8" y="-1325.2">Tick 20</text>
+<rect id="tick_border:20:3_2:20" x="915.2" y="1372.8" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="1580.8" y="-1782.8">Tick 21</text>
+<rect id="tick_border:21:3_3:21" x="1372.8" y="1372.8" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="1580.8" y="-2240.4">Tick 22</text>
+<rect id="tick_border:22:3_4:22" x="1830.4" y="1372.8" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="1580.8" y="-2698">Tick 23</text>
+<rect id="tick_border:23:3_5:23" x="2288" y="1372.8" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="2038.4" y="-410">Tick 24</text>
+<rect id="tick_border:24:4_0:24" x="0" y="1830.4" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="2038.4" y="-867.6">Tick 25</text>
+<rect id="tick_border:25:4_1:25" x="457.6" y="1830.4" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="2038.4" y="-1325.2">Tick 26</text>
+<rect id="tick_border:26:4_2:26" x="915.2" y="1830.4" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="2038.4" y="-1782.8">Tick 27</text>
+<rect id="tick_border:27:4_3:27" x="1372.8" y="1830.4" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="2038.4" y="-2240.4">Tick 28</text>
+<rect id="tick_border:28:4_4:28" x="1830.4" y="1830.4" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="2038.4" y="-2698">Tick 29</text>
+<rect id="tick_border:29:4_5:29" x="2288" y="1830.4" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="2496" y="-410">Tick 30</text>
+<rect id="tick_border:30:5_0:30" x="0" y="2288" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="2496" y="-867.6">Tick 31</text>
+<rect id="tick_border:31:5_1:31" x="457.6" y="2288" width="416" height="416" stroke="black" fill="none"/>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="serif" font-size="18" transform="rotate(90)" x="2496" y="-1325.2">Tick 32</text>
+<rect id="tick_border:32:5_2:32" x="915.2" y="2288" width="416" height="416" stroke="black" fill="none"/>
+</g>
+</svg>
